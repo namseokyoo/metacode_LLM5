@@ -88,9 +88,9 @@ merged["residual"] = merged["y"] - merged["yhat"]
 # TODO: residual 시계열을 시각화하세요.
 fig4, ax2 = plt.subplots(figsize=(14, 4))
 
-ax2.plot(merged["ds"], merged["residual"], linewidth=1.2, label="Residual (y - yhat)")
-ax2.axhline(0, linewidth=1)
-ax2.set_title("Residual Analysis")
+ax2.plot(merged["ds"], merged["residual"], color="purple", marker="o", markersize=4, linewidth=1.2, label="Residual")
+ax2.axhline(0, color="black", linewidth=1, linestyle="--")
+ax2.set_title("Residual Analysis (Actual - Predicted)")
 ax2.set_xlabel("Year")
 ax2.set_ylabel("Residual")
 ax2.grid(True)
